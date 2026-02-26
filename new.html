@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HAPPY PIE CAFE</title>
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="style.css" />
+  
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#" style="color: #b32d2e;">🍰 Happy Pie Cafe</a>
+
+    <ul class="nav d-flex align-items-center list-unstyled mb-0 ms-auto">
+      <li class="nav-item"><a class="nav-link text-dark" href="#" >Home</a></li>
+      
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-dark" href="#" role="button" data-bs-toggle="dropdown">Menu</a>
+        <ul class="dropdown-menu shadow border-0 p-3">
+          <li><h6 class="dropdown-header text-center fw-bold">DESSERTS</h6></li>
+          <li><a class="dropdown-item" href="#">Pies</a></li>
+          <li><a class="dropdown-item" href="#">Cookies</a></li>
+          <li><a class="dropdown-item" href="#">Brownies</a></li>
+          <li><a  class="dropdown-item" href="#">Donut</a></li>
+          <div class="dropdown-divider"></div>
+          <li><h6 class="dropdown-header text-center fw-bold">DRINKS</h6></li>
+          <li><a class="dropdown-item" href="#">Coffees</a></li>
+          <li><a class="dropdown-item" href="#">Tea</a></li>
+        </ul>
+      </li>
+
+      <li class="nav-item dropdown">
+        <a class="nav-link dropdown-toggle text-dark" href="#">About</a>
+        <ul class="dropdown-menu p-3 shadow border-0">
+          <li>
+            <div class="d-flex align-items-center" style="min-width: 300px;">
+              <div class="flex-shrink-0">
+                <img src="about.jpg" class="rounded" style="width: 80px;" alt="About">
+              </div>
+              <div class="ms-3">
+                <h6 class="fw-bold mb-0" style="color: #b32d2e;">Happy Pie Cafe</h6>
+                <small class="text-muted d-block">Made with love since 2020.</small>
+                <a href="about.html" class="small text-danger">Read Our Story</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+      </li>
+      <li class="nav-item"><a class="nav-link text-dark" href="#">Contact</a></li>
+    </ul>
+    <button class="btn btn-danger ms-3 rounded-pill px-4">Order Online</button>
+  </div>
+</nav>
+
+<br><section class="hero">
+      <div class="hero-text">
+        <center>
+          <h1>Welcome to <span>Happy Pie Cafe</span></h1>
+          <p>Delicious homemade pies & treats made with love.</p>
+          <button class="hero-btn">Order Now</button>
+        </center>
+      </div>
+
+      <div class="hero-img">
+        <img src="pic.jpg" alt="Pie" />
+      </div>
+    </section>
+
+
+<section class="container py-5"><br><br>
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card border border-2 border-danger shadow-sm p-4">
+      <div class="card border-0 shadow-sm p-4">
+        <h2 class="text-center mb-4" style="color:#b32d2e">Place Your Order</h2>
+        <form>
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="Your Name" required>
+          </div>
+          <div class="mb-3">
+            <input type="tel" class="form-control" placeholder="Phone Number" required>
+          </div>
+          <div class="mb-3">
+            <select class="form-select" required>
+              <option value="">Choose Your Pie</option>
+              <option>Apple Pie</option>
+              <option>Strawberry Pie</option>
+              <option>Chocolate Pie</option>
+            </select>
+          </div>
+          <div class="mb-3">
+            <textarea class="form-control" rows="3" placeholder="Special Requests"></textarea>
+          </div>
+          <button type="submit" class="btn btn-danger w-100 py-2 fw-bold">Place Order</button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-white py-5">
+  <div class="container text-center">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="p-4 border-0 h-100">
+          <div class="display-5 mb-2">🍓</div>
+          <h4 class="fw-bold">Fresh Ingredients</h4>
+          <p class="text-muted">Only the best quality ingredients</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border-0 h-100">
+          <div class="display-5 mb-2">❤️</div>
+          <h4 class="fw-bold">Baked with Love</h4>
+          <p class="text-muted">Every pie made fresh daily</p>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="p-4 border-0 h-100">
+          <div class="display-5 mb-2">🚚</div>
+          <h4 class="fw-bold">Fast Delivery</h4>
+          <p class="text-muted">Quick and safe doorstep delivery</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="bg-danger text-white py-4 text-center">
+  <p class="mb-0">© 2026 Happy Pie Cafe | Made with Love ❤️</p>
+</footer>
+
+</body>
+</html>
